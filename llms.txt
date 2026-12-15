@@ -18,7 +18,7 @@ This file is a short index. The full reference (every tool, endpoint, limit, FAQ
 - Setup per agent (Claude, Claude Code, ChatGPT, Cursor, Codex, Grok, Gemini, n8n and more): https://www.spacesos.com/agents
 
 ## Pricing
-- 14-day free trial: 1 account, 200 actions, no card. LinkedIn needs the Growth plan from the first account.
+- Free: 1 account, 100 actions a day, no card, no end date. Reading is always free. LinkedIn needs the Growth plan from the first account.
 - Growth: $19 per connected account a month (yearly $179.88 per account), 1,000 actions per account a month included, then $0.005 an action. Reading is free.
 - Details: https://www.spacesos.com/pricing.md
 

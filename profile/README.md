@@ -67,7 +67,7 @@ curl https://api.spacesos.com/v1/messaging/accounts \
 
 ### Pricing
 
-14-day free trial: 1 account, 200 actions, no card. Growth: $19 per account a month, 1,000 actions included, then $0.005 an action. Reading is free. [Details](https://www.spacesos.com/pricing)
+Free: 1 account, 100 actions a day, no card, no end date. Growth: $19 per account a month, 1,000 actions included, then $0.005 an action. Reading is free. [Details](https://www.spacesos.com/pricing)
 
 ### For agents
 
