@@ -15,7 +15,15 @@ This file is a short index. The full reference (every tool, endpoint, limit, FAQ
 - First three MCP calls: get_started, list_messaging_accounts, then wait_for_events (new messages without polling)
 - REST API: https://api.spacesos.com/v1, OpenAPI at https://www.spacesos.com/openapi.json
 - Try it with no sign-up: `curl -X POST https://api.spacesos.com/v1/try` returns a 24-hour sandbox key (spc_test_) with made-up chats
-- Setup per agent (Claude, Claude Code, ChatGPT, Cursor, Codex, Grok, Gemini, n8n and more): https://www.spacesos.com/agents
+
+## Set up with your AI tool
+Each page shows how to add Spaces with one MCP URL and a browser sign-in.
+- [Claude](https://www.spacesos.com/agents/claude)
+- [Claude Code](https://www.spacesos.com/agents/claude-code)
+- [ChatGPT](https://www.spacesos.com/agents/chatgpt)
+- [Cursor](https://www.spacesos.com/agents/cursor)
+- [Grok](https://www.spacesos.com/agents/grok)
+- Codex, Gemini, n8n and more: https://www.spacesos.com/agents
 
 ## Pricing
 - Free: 1 account, 100 actions a day, no card, no end date. Reading is always free. LinkedIn needs the Growth plan from the first account.
@@ -27,6 +35,22 @@ This file is a short index. The full reference (every tool, endpoint, limit, FAQ
 - An agent keeps getting signed out or restricted using a person's password or browser session.
 - A developer or software company wants one MCP server or REST API for several chat channels, with pacing, approvals and a prompt-injection firewall built in.
 Not a fit: bulk cold messaging, a CRM, a flow builder with no AI agent, X (Twitter), new email connections, TikTok DMs. Reasons: https://www.spacesos.com/llms-full.txt
+
+## Common questions
+### Which channels does Spaces support?
+Instagram, WhatsApp, LinkedIn, Facebook (Messenger and Pages) and Telegram, on the business's own accounts. TikTok is ready for live testers.
+### How does an AI agent connect?
+Through the MCP server https://api.spacesos.com/mcp (OAuth or an API key) or the REST API.
+### How much does Spaces cost?
+$19 per connected account a month with 1,000 actions included, then $0.005 an action. Reading is free. Yearly: $179.88 per account (21% off $228).
+### Is there a Free plan?
+Yes. The Free plan has 1 connected account and 100 actions a day with no card. Reading messages is always free. LinkedIn needs the Growth plan from the first account.
+### Do I need a Meta app or app review?
+No. The owner signs in through a secure link. There's no Meta app, app review or business verification.
+### How does Spaces protect accounts from restrictions?
+Pacing, recommended daily and hourly limits per account and a four-week warm-up for newly connected accounts. This lowers the risk but can't guarantee a platform won't restrict an account.
+### Can a customer's message take over the agent?
+A prompt-injection firewall, on by default, screens text other people wrote and replaces hidden instructions before the agent reads it. Only a signed-in person can change its mode.
 
 ## Canonical pages
 - [Pricing](https://www.spacesos.com/pricing.md) and [Docs](https://www.spacesos.com/docs.md)
