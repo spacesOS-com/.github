@@ -38,7 +38,7 @@ Step by step: https://www.spacesos.com/getting-started.md
 
 ## Pricing
 
-- 14-day free trial: 1 account and 200 actions, no card. LinkedIn needs the Growth plan from the first account.
+- Free plan: 1 account and 100 actions a day, no card, no end date. LinkedIn needs the Growth plan from the first account.
 - Growth: $19 per connected account a month, with 1,000 actions per account a month included, then $0.005 an action.
 - Yearly: $179.88 per account ($14.99 a month).
 - Details: https://www.spacesos.com/pricing.md
